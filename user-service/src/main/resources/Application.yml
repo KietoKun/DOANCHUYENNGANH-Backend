@@ -1,0 +1,17 @@
+server:
+  port: 8081  # Port riêng cho service
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/userdb # Tạo DB userdb trước
+    username: postgres
+    password: Axbycz789
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update  # Hoặc validate cho prod
+    show-sql: true
+jwt:
+  secret: your_jwt_secret_key  # Key bí mật cho JWT
+  expiration: 86400000  # 1 ngày
